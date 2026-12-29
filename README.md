@@ -6,6 +6,8 @@ A Claude Code mod that shows a live pixel progress bar above the prompt whenever
 
 You get the file name, percent, size, speed and time left. Each pixel stays in place and drifts through a loop of colors. The bar turns mint when the download is done and red if it fails, then the popup folds away by itself.
 
+Want the same bar for your own downloads, from any app? The Windows app is in [`windows/`](windows/).
+
 ## Install
 
 At the prompt of a terminal session:
