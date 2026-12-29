@@ -82,3 +82,7 @@ claude plugin test .
 | `hooks/parse.ts` | Reads commands and their progress output |
 | `hooks/pixels.ts` | Draws the pixel bar |
 | `hooks/bar.tsx` | The terminal's version of the bar |
+
+## License
+
+[MIT](LICENSE)

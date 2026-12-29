@@ -2,5 +2,6 @@
   "name": "download-tracker",
   "version": "0.5.0",
   "description": "Live progress bars above the prompt for whatever the session is downloading, with a /downloads history pane.",
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }
