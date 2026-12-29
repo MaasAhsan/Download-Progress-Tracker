@@ -1,0 +1,5 @@
+{
+  "name": "download-tracker",
+  "owner": { "name": "MaasAhsan" },
+  "plugins": [{ "name": "download-tracker", "source": "./" }]
+}
