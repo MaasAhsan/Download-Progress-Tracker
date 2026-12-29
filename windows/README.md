@@ -8,7 +8,7 @@ This image is drawn by the app's own code, with sample file names and figures.
 
 ## Install
 
-Download `DownloadTracker-Setup-1.1.0.exe` from the [1.1.0 release](https://github.com/MaasAhsan/Download-Progress-Tracker/releases/tag/windows-v1.1.0), open it and follow the steps. It installs for your account only, with no administrator rights. The installer isn't signed, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**.
+Get `DownloadTracker-Setup-1.1.0.exe` from the [releases page](https://github.com/MaasAhsan/Download-Progress-Tracker/releases). If it isn't there yet, [build it](#build). Open it and follow the steps. It installs for your account only, with no administrator rights. The installer isn't signed, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**.
 
 To remove it, open Windows **Settings**, then **Apps**. Your downloads are left alone.
 
